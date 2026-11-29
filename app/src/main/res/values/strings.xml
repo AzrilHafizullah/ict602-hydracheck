@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">HydraCheck</string>
+
+    <string-array name="activity_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+    </string-array>
 </resources>
