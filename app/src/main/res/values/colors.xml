@@ -2,4 +2,18 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="hydra_primary">#0277BD</color>
+    <color name="hydra_on_primary">#FFFFFF</color>
+    <color name="hydra_primary_container">#D0E8FF</color>
+    <color name="hydra_on_primary_container">#00344F</color>
+    <color name="hydra_secondary_container">#CFE6F5</color>
+    <color name="hydra_on_secondary_container">#0B2A3A</color>
+
+    <color name="hydra_primary_dark">#8FCDFF</color>
+    <color name="hydra_on_primary_dark">#00344F</color>
+    <color name="hydra_primary_container_dark">#004B70</color>
+    <color name="hydra_on_primary_container_dark">#D0E8FF</color>
+    <color name="hydra_secondary_container_dark">#24475C</color>
+    <color name="hydra_on_secondary_container_dark">#CFE6F5</color>
 </resources>

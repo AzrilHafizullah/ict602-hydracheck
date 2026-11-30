@@ -1,8 +1,11 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Base.Theme.HydraCheck" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/hydra_primary</item>
+        <item name="colorOnPrimary">@color/hydra_on_primary</item>
+        <item name="colorPrimaryContainer">@color/hydra_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/hydra_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/hydra_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/hydra_on_secondary_container</item>
     </style>
 
     <style name="Theme.HydraCheck" parent="Base.Theme.HydraCheck" />
