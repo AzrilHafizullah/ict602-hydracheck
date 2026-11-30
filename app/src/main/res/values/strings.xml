@@ -6,4 +6,15 @@
         <item>Moderate</item>
         <item>High</item>
     </string-array>
+
+    <string name="about_title">About HydraCheck</string>
+    <string name="about_description">HydraCheck helps students estimate a daily water target from body weight, activity level and weather, then tracks what is left to drink.</string>
+    <string name="about_name">Muhammad Azril Hafizullah Bin Aidil</string>
+    <string name="about_student_no">2025483052</string>
+    <string name="about_group">CS2703B2</string>
+    <string name="about_programme">CS270</string>
+    <string name="about_course">ICT602 Mobile Technology and Development</string>
+    <string name="about_copyright">© 2026 Muhammad Azril Hafizullah Bin Aidil. Developed for ICT602 Individual Assignment. All rights reserved.</string>
+    <string name="about_github_url">https://github.com/AzrilHafizullah/ict602-hydracheck</string>
+    <string name="about_disclaimer">HydraCheck gives general wellbeing guidance only, not medical advice. If you have a health condition, consult a professional.</string>
 </resources>
