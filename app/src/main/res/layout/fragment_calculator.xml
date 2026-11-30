@@ -117,5 +117,13 @@
             android:layout_marginTop="16dp"
             android:text="General wellbeing guidance only, not medical advice. If you have a health condition, consult a professional."
             android:textAppearance="?attr/textAppearanceBodySmall" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShare"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Share result" />
     </LinearLayout>
 </ScrollView>

@@ -75,6 +75,10 @@ class CalculatorFragment : Fragment() {
         binding.tvRemaining.text =
             "Remaining: ${result.remainingMl} ml (${result.glassesLeft} glasses of 250 ml)"
         binding.tvStatus.text = "Status: ${result.status}"
+        ResultStorage.save(requireContext(), result)
+        binding.btnShare.setOnClickListener {
+            ShareHelper.shareResult(requireContext(), result)
+        }
         binding.cardResult.visibility = View.VISIBLE
     }
 
